@@ -57,6 +57,7 @@ A curated list of awesome PostgreSQL tools, scripts, slides, and short examples.
 - [Listen / Notify in Node.js](http://bjorngylling.com/2011-04-13/postgres-listen-notify-with-node-js.html) - Tiny how to use about listen / notify
 - [JSON Queries](http://webrobots.io/postgresql-json-queries/) - Real examples of using lateral joins and recursive queries on JSON structures
 - [Using postgresql](http://www.postgresguide.com) - Real examples about using postgresql with awesome examples
+- [VPS 安装 PostgreSQL 与安全初始化](https://vpslu.com/reviews/vps-postgresql-install-secure-guide-2026-12.html) - Chinese guide to installing PostgreSQL on Ubuntu, logging in as the postgres system user, keeping the default localhost listen address, creating an application role, and backing up with pg_dump.
 
 ##### Useful slides
 
