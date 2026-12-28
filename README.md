@@ -37,6 +37,7 @@ A curated list of awesome PostgreSQL tools, scripts, slides, and short examples.
 - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring with a PostgreSQL check that connects, runs a query (default `SELECT 1`) and alerts on failure.
 - [OLake](https://github.com/datazip-inc/olake) - Open-source PostgreSQL to Apache Iceberg replication using logical replication (CDC), full refresh and incremental sync. Written in Go.
 - [dbdiff](https://github.com/rekurt/dbdiff) - Compare PostgreSQL schemas, detect drift, and generate migration SQL for review, including offline SQL-file and snapshot comparisons.
+- [postgres-optimizer-mcp](https://github.com/R7lab/postgres-optimizer-mcp) - Zero-dependency, offline Python stdlib MCP server (MIT) that audits PostgreSQL DDL, parses `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)`, checks migration lock modes, and generates `CREATE INDEX CONCURRENTLY` patches. Also published on the Official MCP Registry (`io.github.R7lab/postgres-optimizer-mcp`).
 
 #### SQL plan visualizers
 - [Depesz](http://explain.depesz.com/)
