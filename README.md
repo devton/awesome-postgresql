@@ -37,6 +37,7 @@ A curated list of awesome PostgreSQL tools, scripts, slides, and short examples.
 - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring with a PostgreSQL check that connects, runs a query (default `SELECT 1`) and alerts on failure.
 - [OLake](https://github.com/datazip-inc/olake) - Open-source PostgreSQL to Apache Iceberg replication using logical replication (CDC), full refresh and incremental sync. Written in Go.
 - [dbdiff](https://github.com/rekurt/dbdiff) - Compare PostgreSQL schemas, detect drift, and generate migration SQL for review, including offline SQL-file and snapshot comparisons.
+- [Branchkit](https://github.com/jvandenaardweg/branchkit) - Free, open source database branching for your local PostgreSQL. It's a command-line tool that clones your dev database per git branch or worktree, data included, so you and your AI agents can change, diff and merge data back without breaking each other's work.
 
 #### SQL plan visualizers
 - [Depesz](http://explain.depesz.com/)
