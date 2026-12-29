@@ -57,6 +57,7 @@ A curated list of awesome PostgreSQL tools, scripts, slides, and short examples.
 - [Listen / Notify in Node.js](http://bjorngylling.com/2011-04-13/postgres-listen-notify-with-node-js.html) - Tiny how to use about listen / notify
 - [JSON Queries](http://webrobots.io/postgresql-json-queries/) - Real examples of using lateral joins and recursive queries on JSON structures
 - [Using postgresql](http://www.postgresguide.com) - Real examples about using postgresql with awesome examples
+- [Checking missing JSON metrics](https://zumpo.io/examples/tiktok-ads-daily.sql) - A runnable example using JSONB, ON CONFLICT and generate_series to distinguish a missing day, an absent metric and a reported zero.
 
 ##### Useful slides
 
