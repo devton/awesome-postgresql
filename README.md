@@ -37,6 +37,7 @@ A curated list of awesome PostgreSQL tools, scripts, slides, and short examples.
 - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring with a PostgreSQL check that connects, runs a query (default `SELECT 1`) and alerts on failure.
 - [OLake](https://github.com/datazip-inc/olake) - Open-source PostgreSQL to Apache Iceberg replication using logical replication (CDC), full refresh and incremental sync. Written in Go.
 - [dbdiff](https://github.com/rekurt/dbdiff) - Compare PostgreSQL schemas, detect drift, and generate migration SQL for review, including offline SQL-file and snapshot comparisons.
+- [BackupCert](https://github.com/zybric/backupcert) - Zero-egress local PostgreSQL backup restore verification CLI (`--network none` Docker sandbox, row/SQL assertions, RTO checks, and offline Ed25519 audit evidence).
 
 #### SQL plan visualizers
 - [Depesz](http://explain.depesz.com/)
